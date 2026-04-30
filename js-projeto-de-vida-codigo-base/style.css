@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Poppins:wght@400;600;800&display=swap');
+
+:root {
+    --cor-de-fundo: #0a192f; /* Alterado: azul escuro */
+    --verde: #64ffda;
+    --branco: #FFFFFF;
+    --botao-ativo: #112240;
+    --botao-inativo: rgba(17, 34, 64, 0.5);
+    --texto-fundo: rgba(100, 255, 218, 0.1);
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--branco);
+    font-family: 'Poppins', sans-serif; /* Alterado: nova fonte */
+    font-weight: 400; /* Peso da fonte alterado */
+}
+
+
+.conteudo-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.titulo-principal {
+    text-align: left;
+    width: 100%;
+    font-size: 32px;
+    font-weight: 700; /* Peso adicionado */
+}
+
+.titulo-principal span {
+    color: var(--verde);
+    font-weight: 800; /* Peso adicionado */
+}
+
+.botao {
+    font-family: 'Montserrat', sans-serif; /* Alterado: nova fonte */
+    background-color: var(--botao-inativo);
+    color: var(--branco);
+    display: flex;
+    justify-content: center;
+    padding: 1em;
+    font-size: 18px;
+    align-items: center;
+    width: 100%;
+    border-bottom: 3px dashed var(--verde); /* Alterado: estilo diferente */
+    border-left: 2px solid var(--botao-ativo);
+    border-right: 2px solid var(--botao-ativo);
+    border-top: none;
+    font-weight: 600; /* Peso adicionado */
+}
+
+.botao:first-child {
+    border-radius: 40px 40px 0 0;
+}
+
+.botoes {
+    display: block;
+}
+@media screen and (min-width: 768px) {
+}
+@media screen and (min-width: 768px) {
+    .botoes {
+      display: flex;
+    }
+  }
+  @media screen and (min-width: 768px) {
+    /* Código omitido */
+  
+    .botao:first-child {
+      border-radius: 40px 0 0 0;
+    }
+  }
+  @media screen and (min-width: 768px) {
+    /* Código omitido */
+  
+    .botao:last-child {
+      border-radius: 0 40px 0 0;
+    }
+  }
